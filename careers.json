@@ -1,0 +1,262 @@
+{
+  "interests": {
+    "code": "Coding & tech",
+    "data": "Data & AI",
+    "design": "Design & art",
+    "build": "Electronics & robotics",
+    "people": "Helping people & health",
+    "biz": "Business & startups",
+    "sec": "Security & puzzles",
+    "words": "Writing & media"
+  },
+  "stages": {
+    "school": "Class 10 (choosing a stream)",
+    "inter": "Intermediate / Class 12",
+    "college": "College / Degree"
+  },
+  "careers": [
+    {
+      "id": "sde",
+      "n": "Software Developer",
+      "e": "💻",
+      "t": {
+        "code": 3,
+        "build": 1,
+        "biz": 1,
+        "data": 1
+      },
+      "d": "Build the apps and systems people use every day.",
+      "deg": "MPC/MEC → B.Tech CSE/IT or BCA",
+      "sk": [
+        "Python or JavaScript basics",
+        "Data structures & problem solving",
+        "Git & GitHub",
+        "Web fundamentals (HTML, CSS, JS)",
+        "APIs & databases"
+      ],
+      "pr": [
+        "Personal portfolio website",
+        "Expense tracker app",
+        "Study-group scheduler with login"
+      ],
+      "op": [
+        "Join a beginner hackathon (Devpost, Unstop)",
+        "Fix a \"good first issue\" in open source",
+        "Apply for a summer internship (Internshala, LinkedIn)"
+      ]
+    },
+    {
+      "id": "ai",
+      "n": "AI / Data Engineer",
+      "e": "🤖",
+      "t": {
+        "data": 3,
+        "code": 2,
+        "biz": 1,
+        "sec": 1
+      },
+      "d": "Turn data into predictions, products and decisions.",
+      "deg": "MPC → B.Tech CSE/AI-DS or B.Sc Statistics/Maths",
+      "sk": [
+        "Python & NumPy/Pandas",
+        "Statistics & probability basics",
+        "SQL",
+        "Machine learning fundamentals",
+        "LLMs, prompting & RAG"
+      ],
+      "pr": [
+        "Analyse a public dataset & publish insights",
+        "Spam/sentiment classifier",
+        "Chat-with-your-notes RAG app"
+      ],
+      "op": [
+        "Enter a Kaggle beginner competition",
+        "Join an AI buildathon",
+        "Apply for data/ML internships"
+      ]
+    },
+    {
+      "id": "ux",
+      "n": "UI/UX Designer",
+      "e": "🎨",
+      "t": {
+        "design": 3,
+        "words": 1,
+        "code": 1,
+        "people": 1,
+        "biz": 1
+      },
+      "d": "Design products that feel simple and delightful.",
+      "deg": "Any stream → B.Des / B.Arch / BCA + design portfolio",
+      "sk": [
+        "Design principles & colour/typography",
+        "Figma basics",
+        "User research & wireframing",
+        "Prototyping & usability testing",
+        "Basic HTML/CSS"
+      ],
+      "pr": [
+        "Redesign an app you use daily",
+        "Case study of a local business",
+        "Mobile app design system"
+      ],
+      "op": [
+        "Join a design sprint or ideathon",
+        "Contribute to a nonprofit design project",
+        "Apply for UX internships"
+      ]
+    },
+    {
+      "id": "cyber",
+      "n": "Cybersecurity Analyst",
+      "e": "🛡️",
+      "t": {
+        "sec": 3,
+        "code": 2,
+        "data": 1,
+        "build": 1
+      },
+      "d": "Protect people and companies from digital threats.",
+      "deg": "MPC → B.Tech CSE (Cyber) / B.Sc Cyber Security",
+      "sk": [
+        "Networking basics",
+        "Linux & command line",
+        "Python scripting",
+        "Web security (OWASP Top 10)",
+        "Intro to ethical hacking labs"
+      ],
+      "pr": [
+        "Home-lab network setup",
+        "Password-strength checker",
+        "Write-ups of beginner CTF challenges"
+      ],
+      "op": [
+        "Play beginner CTFs",
+        "Join a campus security club",
+        "Apply for security internships"
+      ]
+    },
+    {
+      "id": "ece",
+      "n": "Electronics & Robotics Engineer",
+      "e": "🔧",
+      "t": {
+        "build": 3,
+        "code": 1,
+        "sec": 1,
+        "design": 1
+      },
+      "d": "Design the hardware, sensors and robots of tomorrow.",
+      "deg": "MPC → B.Tech ECE/EEE/Mechatronics",
+      "sk": [
+        "Basic circuits & electronics",
+        "Arduino / microcontrollers",
+        "C/C++ programming",
+        "Sensors & IoT",
+        "CAD & prototyping"
+      ],
+      "pr": [
+        "Smart plant-watering system",
+        "Line-following robot",
+        "IoT home monitor"
+      ],
+      "op": [
+        "Join a robotics club or competition",
+        "Enter a hardware hackathon",
+        "Apply for core-engineering internships"
+      ]
+    },
+    {
+      "id": "health",
+      "n": "Healthcare & Biotech Professional",
+      "e": "🩺",
+      "t": {
+        "people": 3,
+        "data": 1,
+        "build": 1,
+        "words": 1
+      },
+      "d": "Heal, research and improve human health.",
+      "deg": "BiPC → MBBS / B.Pharm / B.Sc Biotech / Nursing",
+      "sk": [
+        "Strong biology & chemistry base",
+        "Entrance exam prep (NEET etc.)",
+        "Basic anatomy & first aid",
+        "Research reading skills",
+        "Health-data literacy"
+      ],
+      "pr": [
+        "Community health-awareness campaign",
+        "Mini research review on a health topic",
+        "Health tracking dashboard"
+      ],
+      "op": [
+        "Volunteer at a clinic or NGO",
+        "Attend a medical/biotech workshop",
+        "Apply for research or scholarship programs"
+      ]
+    },
+    {
+      "id": "pm",
+      "n": "Entrepreneur / Product Manager",
+      "e": "🚀",
+      "t": {
+        "biz": 3,
+        "people": 1,
+        "design": 1,
+        "code": 1,
+        "words": 1
+      },
+      "d": "Spot problems, build products and lead teams.",
+      "deg": "Any stream → BBA / B.Com / B.Tech + startup experience",
+      "sk": [
+        "Problem discovery & user interviews",
+        "Basic finance & unit economics",
+        "No-code / prototyping tools",
+        "Marketing & storytelling",
+        "Product metrics"
+      ],
+      "pr": [
+        "Validate an idea with 10 interviews",
+        "Launch a no-code MVP",
+        "Run a small campus project or sale"
+      ],
+      "op": [
+        "Join an ideathon or pitch contest",
+        "Apply to a startup fellowship",
+        "Intern at an early-stage startup"
+      ]
+    },
+    {
+      "id": "media",
+      "n": "Content & Digital Media Creator",
+      "e": "🎬",
+      "t": {
+        "words": 3,
+        "design": 2,
+        "biz": 1,
+        "people": 1
+      },
+      "d": "Tell stories that inform, entertain and build audiences.",
+      "deg": "Any stream → BA Journalism / Mass Comm / BBA Marketing",
+      "sk": [
+        "Writing & storytelling",
+        "Video & photo editing",
+        "Social media strategy",
+        "SEO & analytics",
+        "Personal branding"
+      ],
+      "pr": [
+        "Start a niche blog or channel",
+        "30-day content challenge",
+        "Mini documentary"
+      ],
+      "op": [
+        "Enter a writing or film contest",
+        "Freelance for a local brand",
+        "Apply for media internships"
+      ]
+    }
+  ]
+}
+
